@@ -47,7 +47,7 @@
       cdpi = "cd ~/.pi/agent/";
       t = "tmux";
       tas = "tmux new -As";
-      switch = "home-manager switch --flake ~/.config/home-manager#default";
+      switch = "home-manager switch --flake path:$HOME/.config/home-manager#default";
       home = "cd ~/.config/home-manager/";
     };
 
