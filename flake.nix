@@ -19,7 +19,12 @@
     let
       host = import ./host.nix;
 
-      pkgs = nixpkgs.legacyPackages.${host.system};
+      pkgs = import nixpkgs {
+        system = host.system;
+        # Allow only these unfree packages.
+        config.allowUnfreePredicate =
+          pkg: builtins.elem (nixpkgs.lib.getName pkg) [ "antigravity-cli" ];
+      };
     in
     {
       homeConfigurations.default = home-manager.lib.homeManagerConfiguration {

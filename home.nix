@@ -64,6 +64,7 @@ in
     sshfs
     gh
     ripgrep
+    antigravity-cli # Google Antigravity CLI (agy)
     (callPackage ./packages/cli-todo.nix { })
 
     # Nvim utilities
