@@ -65,9 +65,9 @@ in
     gh
     ripgrep
     antigravity-cli # Google Antigravity CLI (agy)
+    watchman
     (callPackage ./packages/cli-todo.nix { })
 
-    # Nvim utilities
     neovim
     tree-sitter
     gcc
