@@ -4,24 +4,24 @@
   lib,
 }:
 let
-  version = "0.27.0";
+  version = "0.28.0";
 
   platforms = {
     "aarch64-darwin" = {
       arch = "aarch64-apple-darwin";
-      sha256 = "1cyky3hzr8km7b9xgx9glmsasz7sp1lq5wcqxr5i5hf0swk05110";
+      sha256 = "0mqnf3qc9k9ik7f3hvprzjghym34iax5p76x84ldj39nrv0221dh";
     };
     "aarch64-linux" = {
       arch = "aarch64-unknown-linux-musl";
-      sha256 = "1z3dxq5b8r7zv1qphfn77im0bjra5nrv64nb66jzcp9qnscwiljp";
+      sha256 = "07f0kclpssxbji28mn77jflwqcdzbwljj468dypmjh03kqdch9gq";
     };
     "x86_64-darwin" = {
       arch = "x86_64-apple-darwin";
-      sha256 = "028s6nvfrdpsh65d15z7kgsjpd8zkidhprq95q01m9gk9vrxz3kb";
+      sha256 = "1m97b45iijmy44i8jgmfhi7ld4ra83jwbixghc6y06rlz5y9nk29";
     };
     "x86_64-linux" = {
       arch = "x86_64-unknown-linux-musl";
-      sha256 = "1h9k1knkdgb8afljii5qzcxpiva9487q82dpni9c2q10qgg4r3px";
+      sha256 = "0l2vvmdrs3y05kfq08m679qwl2ib7qk565pqbhq66d83b5xvs1ig";
     };
   };
   platform = platforms.${stdenvNoCC.hostPlatform.system} or (throw "unsupported system");
