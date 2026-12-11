@@ -67,6 +67,7 @@ in
     antigravity-cli # Google Antigravity CLI (agy)
     watchman
     (callPackage ./packages/cli-todo.nix { })
+    (callPackage ./packages/runes.nix { })
 
     neovim
     tree-sitter
