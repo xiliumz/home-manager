@@ -29,4 +29,8 @@ in
     exec-opts = [ "native.cgroupdriver=cgroupfs" ];
   };
 
+  # Use the script's socket only when no systemd user Docker is running.
+  programs.bash.initExtra = ''
+    [ -S "/run/user/$(id -u)/docker.sock" ] || export DOCKER_HOST=unix://${runDir}/docker.sock
+  '';
 }
