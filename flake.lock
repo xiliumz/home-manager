@@ -36,10 +36,27 @@
         "type": "github"
       }
     },
+    "nixpkgs-pi": {
+      "locked": {
+        "lastModified": 1797066514,
+        "narHash": "sha256-4W3mLSOzugB4qPCT3mrPpN8YuV8aWe7CcmBwB6uInGg=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "d7b359e883fdb05ec71daf77bb6b411607564dfd",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "d7b359e883fdb05ec71daf77bb6b411607564dfd",
+        "type": "github"
+      }
+    },
     "root": {
       "inputs": {
         "home-manager": "home-manager",
-        "nixpkgs": "nixpkgs"
+        "nixpkgs": "nixpkgs",
+        "nixpkgs-pi": "nixpkgs-pi"
       }
     }
   },
