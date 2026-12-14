@@ -29,6 +29,4 @@ in
     exec-opts = [ "native.cgroupdriver=cgroupfs" ];
   };
 
-  # Rootless Docker socket, for tools that ignore `docker context`.
-  home.sessionVariables.DOCKER_HOST = "unix://${runDir}/docker.sock";
 }
