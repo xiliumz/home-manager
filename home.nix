@@ -68,6 +68,7 @@ in
     watchman
     (callPackage ./packages/cli-todo.nix { })
     (callPackage ./packages/runes.nix { })
+    (callPackage ./packages/runes-extensions.nix { })
 
     neovim
     tree-sitter
